@@ -1,0 +1,12 @@
+Package: montyhall
+Title: Simulation of the Monty Hall Game Problem
+Version: 0.0.0.9000
+Authors@R: 
+    person("Aaron", "Graifman", , "aaronmgraifman@gmail.om", role = c("aut", "cre"))
+Description: This package provides functions to simulate the Monty Hall problem. This includes game setup, door selection, door opening, the ability to switch doors, and a repeated simulation function to estimate overall win probabilities for the two strategies; stay and switch. 
+Depends:
+    dplyr
+License: MIT
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
